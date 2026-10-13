@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header fade-in">
+    <div class="header-text">
+      <h1>Product Gallery</h1>
+      <p>Handpicked essentials with a feel for detail.</p>
+    </div>
+    <button
+      id="theme-toggle"
+      class="theme-toggle"
+      type="button"
+      aria-label="Toggle dark mode"
+      aria-pressed="false"
+    >
+      <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="4.5" />
+        <path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8" />
+      </svg>
+      <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M20.6 14.2A8.5 8.5 0 0 1 9.8 3.4a8.5 8.5 0 1 0 10.8 10.8z" />
+      </svg>
+      <span class="toggle-label" id="toggle-label">Dark</span>
+    </button>
+  </header>
+
+  <main class="gallery">
+    <article class="card fade-in" style="--accent: #6366f1; --delay: 0.1s">
+      <div class="card-media">
+        <span class="badge">New</span>
+        <svg class="product-icon" viewBox="0 0 120 120" aria-hidden="true">
+          <path d="M28 72V58a32 32 0 0 1 64 0v14" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" />
+          <rect x="16" y="64" width="18" height="34" rx="9" fill="currentColor" />
+          <rect x="86" y="64" width="18" height="34" rx="9" fill="currentColor" />
+        </svg>
+        <span class="card-overlay">Immersive, studio-grade sound</span>
+      </div>
+      <div class="card-body">
+        <h2>Aurora Headphones</h2>
+        <p class="card-desc">Wireless over-ear headphones with adaptive noise cancelling and 40-hour battery.</p>
+        <div class="card-footer">
+          <span class="price">$149</span>
+          <button class="add-btn" type="button">Add to Cart</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card fade-in" style="--accent: #f59e0b; --delay: 0.25s">
+      <div class="card-media">
+        <span class="badge">Sale</span>
+        <svg class="product-icon" viewBox="0 0 120 120" aria-hidden="true">
+          <rect x="46" y="12" width="28" height="22" rx="7" fill="currentColor" />
+          <rect x="46" y="86" width="28" height="22" rx="7" fill="currentColor" />
+          <circle cx="60" cy="60" r="30" fill="none" stroke="currentColor" stroke-width="7" />
+          <path d="M60 44v17l12 8" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span class="card-overlay">Track every move, all week long</span>
+      </div>
+      <div class="card-body">
+        <h2>Pulse Smartwatch</h2>
+        <p class="card-desc">A titanium-cased smartwatch with health tracking, GPS, and a 7-day battery life.</p>
+        <div class="card-footer">
+          <span class="price">$199</span>
+          <button class="add-btn" type="button">Add to Cart</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card fade-in" style="--accent: #10b981; --delay: 0.4s">
+      <div class="card-media">
+        <span class="badge">Hot</span>
+        <svg class="product-icon" viewBox="0 0 120 120" aria-hidden="true">
+          <rect x="16" y="36" width="88" height="58" rx="14" fill="currentColor" />
+          <rect x="44" y="24" width="32" height="14" rx="5" fill="currentColor" />
+          <circle cx="60" cy="65" r="17" fill="var(--surface)" />
+          <circle cx="60" cy="65" r="9" fill="currentColor" />
+        </svg>
+        <span class="card-overlay">Shoot sharper, in any light</span>
+      </div>
+      <div class="card-body">
+        <h2>Vista Mirrorless Camera</h2>
+        <p class="card-desc">A compact 32MP mirrorless camera with fast autofocus and 4K video, built for travel.</p>
+        <div class="card-footer">
+          <span class="price">$899</span>
+          <button class="add-btn" type="button">Add to Cart</button>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
